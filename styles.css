@@ -1,0 +1,181 @@
+@font-face {
+    font-family: "Lucy Said Ok";
+    src: url("fonts/LucySaidOkPersonalUse.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+    color: #ffffff;
+    padding: 0;
+    margin: 0;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bff-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto 0 auto;
+    padding: 20px 0 0 0;
+    width: 720px;
+    height: 600px;
+    background-image: url("images/bench1e.jpg");
+    background-size: cover;
+    text-shadow: 4px 2px 3px black;
+    box-shadow: 0 0 100px #d45789;
+}
+
+.shiny {
+    box-shadow: 0 0 100px #d45789;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+/* #gift-img-cheers {
+    height: 200px;
+} */
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 720px;
+    height: 480px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/hvd1024x696.webp");
+    background-size: cover;
+    box-shadow: 0 0 100px #d45789;
+}
+
+#gift-img-happy:hover {
+    background-image: url("images/jackin.jpg");
+    background-size: 100%;
+}
+
+#gift-img-hot {
+    background-image: url("images/valentine1.png");
+}
+
+#gift-img-hot:hover {
+    background-image: url("images/ramen2.jpg");
+    background-size: 100%;
+}
+
+#gift-img-genius {
+    background-image: url("images/valentine2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#gift-img-genius:hover {
+    background-image: url("images/icecream.jpg");
+    background-size: 100%;
+}
+
+#gift-img-badass {
+    background-image: url("images/OIP.webp");
+    background-size: cover;
+    box-shadow: 0 0 100px #b33ebc;
+}
+
+#gift-img-badass:hover {
+    background-image: url("images/luigis2.jpg");
+    background-size: 100%;
+}
+
+#gift-img-cheers {
+    background-image: url("images/valentinefloral1.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 0 100px #b33ebc;
+}
+
+#gift-img-cheers:hover {
+    background-image: url("images/stitches.jpg");
+    background-size: 100%;
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+#prop {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    font-family: 'Lucy Said Ok', Times, serif;
+    font-weight: 500;
+    font-size: 40px; 
+    align-items: center;
+    justify-content: center;
+    width: 860px;
+    margin-bottom: 70px;
+}
+
+p {
+    margin: 6px 0 0 0;
+}
+
+#preg {
+    text-shadow: 0 0 8px #9c81f5;
+    text-decoration: underline;
+}
+
+.end {
+    margin: 20px auto;
+    max-width: 720px;
+    height: 480px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/kimi.jpg");
+    background-size: cover;
+    box-shadow: 0 0 100px #d45789;
+    background-repeat: no-repeat;
+    background-position: center;
+}
